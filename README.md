@@ -2,6 +2,8 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.1.
 
+Application that allows user to keep track of plants and items they have purchased for their home gardens. With the ability to keep track of every plant and item they purchase as well as the year they have planted.
+
 ## Development server
 
 To start a local development server, run:
